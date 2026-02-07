@@ -1,4 +1,4 @@
-# Grader-info
+# TrackMyGrade-info
 Privacy Policy – GradeTrack
 
 Last updated: 22 Jan, 2026
